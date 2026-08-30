@@ -1499,10 +1499,8 @@ page("/contact/",
         <textarea id="message" name="message" placeholder="How many entities, how many locations, what you run today, and what is going wrong." required></textarea>
       </div>
       <!-- Silent bot checks. Both are ignored by people and filled in by scripts. -->
-      <div class="hp" aria-hidden="true" style="position:absolute!important;left:-9999px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important;opacity:0!important;pointer-events:none">
-        <label for="cr_reference">Reference</label>
-        <input id="cr_reference" name="cr_reference" type="text" tabindex="-1" autocomplete="off" style="width:1px;height:1px;opacity:0">
-      </div>
+      <!-- bot check: never rendered, never focusable, no styling dependency -->
+      <input type="hidden" name="cr_reference" id="cr_reference" value="">
       <input type="hidden" name="loaded_at" id="loadedAt" value="">
       {TURNSTILE}
       <button class="btn btn--full" type="submit" id="submitBtn">Send message</button>
