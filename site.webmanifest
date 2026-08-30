@@ -1,0 +1,12 @@
+{
+  "name": "Cloudrock Technologies",
+  "short_name": "Cloudrock",
+  "description": "ERPNext and Zoho implementation for Nigerian businesses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FF6900",
+  "icons": [
+    { "src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,23 @@
+# www to apex
+https://www.cloudrock.ng/*   https://cloudrock.ng/:splat   301
+
+# old WordPress URLs -> new structure
+/business-application-services/*  /services/business-applications/  301
+/cloud-services/*                 /services/cloud/                  301
+/digital-consulting/*             /services/digital-consulting/     301
+/erpnext-solution/*               /solutions/erpnext/               301
+/zoho-workplace/*                 /solutions/zoho-workplace/        301
+/microsoft-azure/*                /solutions/microsoft-azure/       301
+/manufacturing/*                  /industries/manufacturing/        301
+/retails/*                        /industries/retail/               301
+/retail/*                         /industries/retail/               301
+/hospitality/*                    /industries/hospitality/          301
+/logistics/*                      /industries/logistics/            301
+/about-us/*                       /about/                           301
+/contact-us/*                     /contact/                         301
+/the-top-5-benefits-of-using-software-as-a-service-saas/  /insights/benefits-of-software-as-a-service/  301
+/streamlining-manufacturing-operations-the-benefits-of-implementing-an-erp-system/  /insights/erp-for-manufacturing-operations/  301
+/moving-your-business-to-the-cloud/  /insights/moving-your-business-to-the-cloud/  301
+/global-adaptation-mapping-initiative/  /insights/moving-your-business-to-the-cloud/  301
+/an-it-strategy-that-would-please/  /insights/an-it-strategy-that-would-please/  301
+/index.html                       /                                 301
