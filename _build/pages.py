@@ -28,7 +28,7 @@ SITE = {
     "og_image": "https://cloudrock.ng/assets/og-cover.png",
     # Paste the Turnstile site key here to switch the widget on. Public by
     # design. Leave empty and the form still works, with the silent checks only.
-    "turnstile_sitekey": "",
+    "turnstile_sitekey": "0x4AAAAAAGkZyYbz7LpRd91z",
     "footer_blurb": "ERPNext and Zoho implementation for Nigerian businesses. "
                     "We scope it properly, configure it to how you actually work, "
                     "train your people and stay after go-live.",
